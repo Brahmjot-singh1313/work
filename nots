@@ -1,0 +1,19 @@
+// SEO 
+
+discription meta tag
+
+canonical meta tag 
+
+opengraph tag ( og ) { when we share our link on watsapp or any other platform and it will show the thumbnail }
+
+twitter tag is diffrent for og
+
+robots meta tag { it will tell the web croller that how the crowler must way how it will access our website }
+
+favicon 
+
+for apple we use apple touch icon
+
+preconnect to connect the website from the other website from which our website inherit icons, images colors etc.
+
+h.w {core web vitals}
